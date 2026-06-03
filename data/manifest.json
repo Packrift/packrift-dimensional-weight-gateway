@@ -1,0 +1,20 @@
+{
+  "dim_sensitive_count": 540,
+  "files": [
+    "/",
+    "/methodology/",
+    "/data/stats.json",
+    "/data/sample-dimensional-weight.jsonl",
+    "/agent-manifest.json",
+    "/openapi.json",
+    "/llms.txt",
+    "/llms-full.txt"
+  ],
+  "full_atlas": "https://packrift-dimensional-weight-atlas.vercel.app/",
+  "generated_at": "2026-06-03T07:26:25Z",
+  "parcel_review_flagged_count": 2183,
+  "site": "https://packrift-dimensional-weight-gateway.vercel.app",
+  "source_records": 2510,
+  "source_sitemap_url_count": 2549,
+  "title": "Packrift Dimensional Weight Agent Gateway"
+}

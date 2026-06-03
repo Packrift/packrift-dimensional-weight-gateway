@@ -1,0 +1,10 @@
+# Packrift Dimensional Weight Agent Gateway
+
+https://packrift-dimensional-weight-gateway.vercel.app/ is a compact public gateway for static Packrift dimensional-weight, DIM-lift, density, and parcel-review signals.
+
+- Full atlas: https://packrift-dimensional-weight-atlas.vercel.app/
+- Stats JSON: https://packrift-dimensional-weight-gateway.vercel.app/data/stats.json
+- Sample JSONL: https://packrift-dimensional-weight-gateway.vercel.app/data/sample-dimensional-weight.jsonl
+- Agent Manifest: https://packrift-dimensional-weight-gateway.vercel.app/agent-manifest.json
+
+Boundary: static public catalog-derived dimensional-weight reference only; no live checkout rate, carrier-rule-compliance, substitute approval, delivery promise, supplier cost, margin, customer/order/cart/payment, credential, private source path, or private freight claim.

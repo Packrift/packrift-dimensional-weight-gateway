@@ -1,0 +1,274 @@
+{
+  "billable_weight_bands_139_lb": {
+    "0-5": 109,
+    "150+": 90,
+    "25-75": 799,
+    "5-25": 1445,
+    "75-150": 67
+  },
+  "boundaries": [
+    "Static public catalog-derived dimensional-weight reference only.",
+    "Dimensional weight uses cubic inches divided by 139 and 166 as references only.",
+    "No live checkout, live carrier-rate, carrier-rule-compliance, substitute-approval, delivery-promise, supplier-cost, margin, customer, order, cart, payment, credentials, private source path, or private freight claim.",
+    "Verify live facts on Packrift.com before purchase decisions."
+  ],
+  "density_bands_lb_per_ft3": {
+    "0-5": 216,
+    "15-35": 635,
+    "35-75": 407,
+    "5-15": 402,
+    "75+": 850
+  },
+  "dim_lift_bands_139_lb": {
+    "0": 1970,
+    "0-5": 93,
+    "100-500": 44,
+    "25-100": 160,
+    "5-25": 192,
+    "500+": 51
+  },
+  "dim_sensitive_count": 540,
+  "dim_statuses": {
+    "actual_weight_dominant": 1970,
+    "dim_weight_sensitive": 540
+  },
+  "dim_weight_bands_139_lb": {
+    "0-5": 1260,
+    "150+": 90,
+    "25-75": 362,
+    "5-25": 731,
+    "75-150": 67
+  },
+  "dimensions_statuses": {
+    "catalog_spec_readback": 2195,
+    "metafield": 315
+  },
+  "families": {
+    "boxes": 1303,
+    "labels": 94,
+    "mailers": 684,
+    "other": 53,
+    "poly bags": 222,
+    "strapping": 62,
+    "tags": 45,
+    "tape": 12,
+    "void fill": 35
+  },
+  "family_count": 9,
+  "full_atlas": "https://packrift-dimensional-weight-atlas.vercel.app/",
+  "gateway_sitemap_url_count": 20,
+  "generated_at": "2026-06-03T07:26:25Z",
+  "high_impact_count": 500,
+  "merchant_availability": {
+    "IN_STOCK": 2510
+  },
+  "merchant_statuses": {
+    "active": 2509,
+    "disapproved": 1
+  },
+  "parcel_review_flagged_count": 2183,
+  "parcel_review_flags": {
+    "dimensional_weight_gap_50pct_plus": 371,
+    "dimensional_weight_gap_5lb_plus": 447,
+    "high_density_pack": 1711,
+    "length_plus_girth_over_105in": 217,
+    "longest_side_over_48in": 120,
+    "low_density_cube": 154,
+    "none": 327
+  },
+  "product_types": {
+    "Adhesives & Glue": 1,
+    "Bags - Poly": 240,
+    "Bins, Shelving & Storage": 184,
+    "Boxes - Corrugated": 1126,
+    "Boxes - Mailers": 624,
+    "Bubble, Foam & Cushioning": 72,
+    "Chipboard Cartons": 101,
+    "Cold Packs": 23,
+    "Edge Protectors": 62,
+    "Envelopes & Mailers": 62,
+    "Facilities Maintenance": 1,
+    "Material Handling": 5,
+    "Papers, Newsprint & Tissue": 5,
+    "Tape Dispensers": 1,
+    "Warehouse Supplies": 3
+  },
+  "sample_count": 30,
+  "site": "https://packrift-dimensional-weight-gateway.vercel.app",
+  "source_owned_url_count_reported": 2549,
+  "source_public_safe_records": 2510,
+  "source_sitemap_url_count": 2549,
+  "title": "Packrift Dimensional Weight Agent Gateway",
+  "top_dim_lift_examples": [
+    {
+      "billable_weight_139_lb": 1843,
+      "dim_lift_139_lb": 1784.86,
+      "dim_lift_pct_139": 3069.93,
+      "dim_weight_139_lb": 1843,
+      "family": "tags",
+      "parcel_review_flags": [
+        "dimensional_weight_gap_5lb_plus",
+        "dimensional_weight_gap_50pct_plus",
+        "longest_side_over_48in",
+        "length_plus_girth_over_105in",
+        "low_density_cube"
+      ],
+      "product_url": "https://packrift.com/products/58x46x96-4-mil-clear-pallet-covers-heavy-duty-protection-case-of-25",
+      "sku": "PC544",
+      "title": "58x46x96\" 4 Mil Clear Pallet Covers - Heavy Duty Protection, Case of 25"
+    },
+    {
+      "billable_weight_139_lb": 1843,
+      "dim_lift_139_lb": 1776.98,
+      "dim_lift_pct_139": 2691.58,
+      "dim_weight_139_lb": 1843,
+      "family": "tags",
+      "parcel_review_flags": [
+        "dimensional_weight_gap_5lb_plus",
+        "dimensional_weight_gap_50pct_plus",
+        "longest_side_over_48in",
+        "length_plus_girth_over_105in",
+        "low_density_cube"
+      ],
+      "product_url": "https://packrift.com/products/58x46x96-2-mil-clear-pallet-covers-moisture-protection-case-of-50",
+      "sku": "PC523",
+      "title": "58x46x96\" 2 Mil Clear Pallet Covers - Moisture Protection, Case of 50"
+    },
+    {
+      "billable_weight_139_lb": 1803,
+      "dim_lift_139_lb": 1735.64,
+      "dim_lift_pct_139": 2576.66,
+      "dim_weight_139_lb": 1803,
+      "family": "tags",
+      "parcel_review_flags": [
+        "dimensional_weight_gap_5lb_plus",
+        "dimensional_weight_gap_50pct_plus",
+        "longest_side_over_48in",
+        "length_plus_girth_over_105in",
+        "low_density_cube"
+      ],
+      "product_url": "https://packrift.com/products/58x48x90-2-mil-clear-pallet-covers-case-of-50",
+      "sku": "PC524",
+      "title": "58x48x90\" 2 Mil Clear Pallet Covers - Case of 50"
+    },
+    {
+      "billable_weight_139_lb": 1724,
+      "dim_lift_139_lb": 1660.4,
+      "dim_lift_pct_139": 2610.69,
+      "dim_weight_139_lb": 1724,
+      "family": "tags",
+      "parcel_review_flags": [
+        "dimensional_weight_gap_5lb_plus",
+        "dimensional_weight_gap_50pct_plus",
+        "longest_side_over_48in",
+        "length_plus_girth_over_105in",
+        "low_density_cube"
+      ],
+      "product_url": "https://packrift.com/products/52x48x96-4-mil-clear-pallet-covers-25-case",
+      "sku": "PC475",
+      "title": "52x48x96\" 4 Mil Clear Pallet Covers - 25/Case"
+    },
+    {
+      "billable_weight_139_lb": 1641,
+      "dim_lift_139_lb": 1588.3,
+      "dim_lift_pct_139": 3013.85,
+      "dim_weight_139_lb": 1641,
+      "family": "poly bags",
+      "parcel_review_flags": [
+        "dimensional_weight_gap_5lb_plus",
+        "dimensional_weight_gap_50pct_plus",
+        "longest_side_over_48in",
+        "length_plus_girth_over_105in",
+        "low_density_cube"
+      ],
+      "product_url": "https://packrift.com/products/54x44x96-4-mil-vci-gusseted-poly-bags-corrosion-protection-case-of-20",
+      "sku": "VCIPB5444G",
+      "title": "54x44x96\" 4 Mil VCI Gusseted Poly Bags - Corrosion Protection, Case of 20"
+    },
+    {
+      "billable_weight_139_lb": 1641,
+      "dim_lift_139_lb": 1584.14,
+      "dim_lift_pct_139": 2786.04,
+      "dim_weight_139_lb": 1641,
+      "family": "tags",
+      "parcel_review_flags": [
+        "dimensional_weight_gap_5lb_plus",
+        "dimensional_weight_gap_50pct_plus",
+        "longest_side_over_48in",
+        "length_plus_girth_over_105in",
+        "low_density_cube"
+      ],
+      "product_url": "https://packrift.com/products/54x44x96-1-mil-clear-pallet-covers-100-case",
+      "sku": "PC507",
+      "title": "54x44x96\" 1 Mil Clear Pallet Covers - 100/Case"
+    },
+    {
+      "billable_weight_139_lb": 1592,
+      "dim_lift_139_lb": 1534.08,
+      "dim_lift_pct_139": 2648.62,
+      "dim_weight_139_lb": 1592,
+      "family": "tags",
+      "parcel_review_flags": [
+        "dimensional_weight_gap_5lb_plus",
+        "dimensional_weight_gap_50pct_plus",
+        "longest_side_over_48in",
+        "length_plus_girth_over_105in",
+        "low_density_cube"
+      ],
+      "product_url": "https://packrift.com/products/48x48x96-1-mil-clear-pallet-covers-case-of-100",
+      "sku": "PC505",
+      "title": "48x48x96\" 1 Mil Clear Pallet Covers - Case of 100"
+    },
+    {
+      "billable_weight_139_lb": 1581,
+      "dim_lift_139_lb": 1529.22,
+      "dim_lift_pct_139": 2953.3,
+      "dim_weight_139_lb": 1581,
+      "family": "tags",
+      "parcel_review_flags": [
+        "dimensional_weight_gap_5lb_plus",
+        "dimensional_weight_gap_50pct_plus",
+        "longest_side_over_48in",
+        "length_plus_girth_over_105in",
+        "low_density_cube"
+      ],
+      "product_url": "https://packrift.com/products/52x44x96-clear-2-mil-pallet-covers-case-of-50",
+      "sku": "PC519",
+      "title": "52x44x96\" Clear 2 Mil Pallet Covers - Case of 50"
+    },
+    {
+      "billable_weight_139_lb": 1382,
+      "dim_lift_139_lb": 1332.84,
+      "dim_lift_pct_139": 2711.23,
+      "dim_weight_139_lb": 1382,
+      "family": "poly bags",
+      "parcel_review_flags": [
+        "dimensional_weight_gap_5lb_plus",
+        "dimensional_weight_gap_50pct_plus",
+        "longest_side_over_48in",
+        "length_plus_girth_over_105in",
+        "low_density_cube"
+      ],
+      "product_url": "https://packrift.com/products/50x48x80-4-mil-vci-gusseted-poly-bag-corrosion-protection-case-of-20",
+      "sku": "VCIPB5048G",
+      "title": "50x48x80\" 4 Mil VCI Gusseted Poly Bag - Corrosion Protection, Case of 20"
+    },
+    {
+      "billable_weight_139_lb": 1382,
+      "dim_lift_139_lb": 1329.7,
+      "dim_lift_pct_139": 2542.45,
+      "dim_weight_139_lb": 1382,
+      "family": "tags",
+      "parcel_review_flags": [
+        "dimensional_weight_gap_5lb_plus",
+        "dimensional_weight_gap_50pct_plus",
+        "longest_side_over_48in",
+        "length_plus_girth_over_105in",
+        "low_density_cube"
+      ],
+      "product_url": "https://packrift.com/products/48x40x100-clear-1-mil-pallet-covers-100-case",
+      "sku": "PC501",
+      "title": "48x40x100\" Clear 1 Mil Pallet Covers - 100/Case"
+    }
+  ]
+}

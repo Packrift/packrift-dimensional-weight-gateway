@@ -1,0 +1,64 @@
+{
+  "agent_notes": "Read-only public gateway. No account, login, API key, token, password, passkey, payment, or 2FA is required to read the public files. Full SKU pages live at the linked Packrift Dimensional Weight Atlas. This is not a ChatGPT placement claim, search ranking claim, third-party endorsement, live checkout rate, delivery promise, real-time inventory source, rich-result eligibility claim, supplier-cost disclosure, margin report, customer/order/cart/payment system, private source path, private freight source, carrier-rule compliance claim, substitute approval, or live availability claim.",
+  "authentication": {
+    "instructions": null,
+    "required": false,
+    "type": "none"
+  },
+  "categories": [
+    "commerce",
+    "logistics",
+    "shipping",
+    "engineering"
+  ],
+  "contact": {
+    "email": "farhan@packrift.com",
+    "github": "https://github.com/Packrift",
+    "support_url": "https://packrift.com/pages/contact"
+  },
+  "description": "A compact no-auth Packrift gateway for static public dimensional-weight, DIM-lift, density, and parcel-review signals mapped to public-safe catalog records.",
+  "documentation": "https://packrift-dimensional-weight-gateway.vercel.app/llms.txt",
+  "endpoints": [
+    {
+      "description": "Fetch dimensional-weight gateway counts and source boundaries.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/data/stats.json",
+      "response_description": "Public JSON stats for DIM status, parcel-review flags, DIM-lift bands, density bands, catalog families, product types, and source asset URLs."
+    },
+    {
+      "description": "Fetch sample public Packrift dimensional-weight rows.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/data/sample-dimensional-weight.jsonl",
+      "response_description": "Public-safe sample SKUs with dimensions, physical weight, DIM weights, billable-weight references, DIM lift, density, parcel-review flags, product URL, and catalog status fields."
+    },
+    {
+      "description": "Enumerate Dimensional Weight Gateway URLs.",
+      "method": "GET",
+      "parameters": [],
+      "path": "/sitemap.xml",
+      "response_description": "XML sitemap containing crawlable gateway URLs."
+    }
+  ],
+  "homepage": "https://packrift-dimensional-weight-gateway.vercel.app/",
+  "last_updated": "2026-06-03T07:26:25Z",
+  "name": "Packrift Dimensional Weight Agent Gateway",
+  "pricing": {
+    "free_tier": {
+      "queries_per_day": null,
+      "queries_per_month": null
+    },
+    "model": "free",
+    "paid_tier": null,
+    "support_url": "https://packrift.com/pages/contact"
+  },
+  "primary_category": "reference",
+  "provider": {
+    "name": "Packrift LLC",
+    "url": "https://packrift.com/"
+  },
+  "schema_version": "agentmanifest-0.3",
+  "spec_version": "agentmanifest-0.3",
+  "version": "1.0.0"
+}

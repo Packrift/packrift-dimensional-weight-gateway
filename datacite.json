@@ -1,0 +1,25 @@
+{
+  "attributes": {
+    "creators": [
+      {
+        "name": "Packrift LLC"
+      }
+    ],
+    "descriptions": [
+      {
+        "description": "Compact Packrift static dimensional-weight and parcel-review gateway.",
+        "descriptionType": "Abstract"
+      }
+    ],
+    "publicationYear": 2026,
+    "publisher": "Packrift LLC",
+    "titles": [
+      {
+        "title": "Packrift Dimensional Weight Agent Gateway"
+      }
+    ],
+    "url": "https://packrift-dimensional-weight-gateway.vercel.app/"
+  },
+  "id": "https://packrift-dimensional-weight-gateway.vercel.app/",
+  "type": "Dataset"
+}

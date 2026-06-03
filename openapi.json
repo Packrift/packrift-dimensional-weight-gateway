@@ -1,0 +1,45 @@
+{
+  "info": {
+    "description": "A compact no-auth Packrift gateway for static public dimensional-weight, DIM-lift, density, and parcel-review signals mapped to public-safe catalog records.",
+    "title": "Packrift Dimensional Weight Agent Gateway",
+    "version": "1.0.0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/data/sample-dimensional-weight.jsonl": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "JSONL sample"
+          }
+        },
+        "summary": "Sample dimensional-weight rows"
+      }
+    },
+    "/data/stats.json": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Stats JSON"
+          }
+        },
+        "summary": "Dimensional-weight gateway stats"
+      }
+    },
+    "/sitemap.xml": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Sitemap XML"
+          }
+        },
+        "summary": "Gateway sitemap"
+      }
+    }
+  },
+  "servers": [
+    {
+      "url": "https://packrift-dimensional-weight-gateway.vercel.app"
+    }
+  ]
+}

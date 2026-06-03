@@ -1,0 +1,17 @@
+# Packrift Dimensional Weight Agent Gateway
+
+Records represented from the full atlas: 2,510 public-safe SKUs and 2,549 source URLs.
+
+DIM-sensitive rows: 540
+Parcel-review flagged rows: 2,183
+High-impact rows: 500
+
+DIM statuses: {"actual_weight_dominant": 1970, "dim_weight_sensitive": 540}
+Parcel review flags: {"dimensional_weight_gap_50pct_plus": 371, "dimensional_weight_gap_5lb_plus": 447, "high_density_pack": 1711, "length_plus_girth_over_105in": 217, "longest_side_over_48in": 120, "low_density_cube": 154, "none": 327}
+DIM lift bands: {"0": 1970, "0-5": 93, "100-500": 44, "25-100": 160, "5-25": 192, "500+": 51}
+Density bands: {"0-5": 216, "15-35": 635, "35-75": 407, "5-15": 402, "75+": 850}
+Families: {"boxes": 1303, "labels": 94, "mailers": 684, "other": 53, "poly bags": 222, "strapping": 62, "tags": 45, "tape": 12, "void fill": 35}
+
+Use https://packrift-dimensional-weight-gateway.vercel.app/data/stats.json and https://packrift-dimensional-weight-gateway.vercel.app/data/sample-dimensional-weight.jsonl for compact public data. Use https://packrift-dimensional-weight-atlas.vercel.app/ for full SKU pages and source sidecars.
+
+No live checkout, live carrier-rate, carrier-rule-compliance, substitute-approval, delivery-promise, supplier-cost, margin, customer/order/cart/payment, credential, private source path, private freight, ranking, endorsement, or ChatGPT placement claim is made.
